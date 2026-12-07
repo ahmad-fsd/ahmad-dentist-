@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Ahmad - Best Dentist in Faisalabad</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#f0f9ff;overflow-x:hidden}
+header{background:linear-gradient(135deg,#0ea5e9,#0369a1);color:white;padding:18px 15px;text-align:center;position:sticky;top:0;z-index:99;box-shadow:0 4px 20px rgba(0,0,0,.2)}
+header h1{font-size:26px;animation:slideDown 1s}
+header p{font-size:13px;opacity:.9}
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;padding:25px 15px;gap:20px;background:white}
+.hero-text{flex:1;min-width:280px;animation:slideLeft 1s}
+.hero-text h2{font-size:32px;color:#0c4a6e;line-height:1.1}
+.hero-text h2 span{color:#0ea5e9}
+.hero-text p{margin:12px 0;color:#475569;font-size:14px}
+.btn{display:inline-block;background:#0ea5e9;color:white;padding:12px 22px;border-radius:50px;text-decoration:none;font-weight:700;margin-top:5px;box-shadow:0 8px 20px rgba(14,165,233,.4)}
+.hero-img{flex:1;min-width:280px;animation:slideRight 1s}
+.hero-img img{width:100%;border-radius:20px;box-shadow:0 15px 30px rgba(0,0,0,.2);animation:float 3s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes slideLeft{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:translateX(0)}}
+@keyframes slideRight{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:translateX(0)}}
+@keyframes slideDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.title{text-align:center;padding:30px 10px 10px}
+.title h2{font-size:26px;color:#0c4a6e}
+.title p{color:#64748b;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;padding:20px;max-width:1100px;margin:auto}
+.card{background:white;border-radius:18px;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,.08);animation:fadeUp .8s;transition:.3s}
+.card:hover{transform:translateY(-8px) scale(1.02)}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-body{padding:15px}
+.card-body h3{font-size:17px;color:#0c4a6e}
+.card-body p{font-size:12.5px;color:#64748b;margin:6px 0 10px}
+.price{display:flex;justify-content:space-between;align-items:center}
+.price b{color:#0ea5e9;font-size:18px}
+.price span{background:#e0f2fe;color:#0369a1;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:700}
+.book{background:linear-gradient(135deg,#0c4a6e,#0ea5e9);padding:30px 15px;color:white}
+.book-box{max-width:600px;margin:auto;background:white;color:#333;border-radius:20px;padding:22px;box-shadow:0 20px 40px rgba(0,0,0,.3);animation:fadeUp 1s}
+.book-box h2{text-align:center;color:#0c4a6e;font-size:22px}
+.book-box p{text-align:center;font-size:12px;color:#64748b;margin-bottom:15px}
+.book-box label{font-size:13px;font-weight:600;display:block;margin-top:12px}
+.book-box input,.book-box select{width:100%;padding:12px;border:2px solid #e2e8f0;border-radius:12px;margin-top:5px;outline:none;font-size:14px}
+.book-box input:focus,.book-box select:focus{border-color:#0ea5e9}
+.book-btn{width:100%;background:#25D366;color:white;border:none;padding:14px;border-radius:12px;font-weight:800;font-size:16px;margin-top:18px;cursor:pointer}
+.call-btn{display:block;text-align:center;background:#0ea5e9;color:white;padding:13px;border-radius:12px;text-decoration:none;font-weight:700;margin-top:10px}
+footer{text-align:center;padding:20px;font-size:12px;color:#64748b;background:white}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 10px 25px rgba(0,0,0,.3);animation:float 2s infinite;z-index:100}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🦷 Dr. Ahmad Dental Clinic</h1>
+<p>Faisalabad ka Best & Sasta Dentist • Pain-Free Treatment</p>
+</header>
+
+<div class="hero">
+<div class="hero-text">
+<h2>Ab Dard Se <span>Azadi!</span><br>Muskurahat Wapis Lao 😁</h2>
+<p>10+ Saal ka Experience. Modern Machine, Saaf Suthra Clinic, Aur Bilkul Dard Ke Baghair Ilaaj. Aaj hi apni Appointment Book Karain!</p>
+<p>⭐ 4.9 Rating | 👨‍⚕️ 5000+ Khush Patients | 📍 Faisalabad</p>
+<a class="btn" href="#booking">📅 Appointment Book Karain</a>
+</div>
+<div class="hero-img">
+<img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&q=80" alt="Dentist">
+</div>
+</div>
+
+<div class="title"><h2>🦷 Hamari Services & Price List</h2><p>Side me pic, sath problem aur sath hi price - Sab clear, koi dhoka nahi</p></div>
+
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=800&q=80"><div class="card-body"><h3>✨ Teeth Cleaning / Scaling</h3><p>Peelay daant, smell aur pathri ka khatma. 30 min me chamakte daant.</p><div class="price"><b>Rs. 1,500</b><span>30 MIN</span></div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&q=80"><div class="card-body"><h3>😁 Teeth Whitening</h3><p>Daant 3-4 shade tak gore. Shadi / Party ke liye best treatment.</p><div class="price"><b>Rs. 8,000</b><span>1 HOUR</span></div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&q=80"><div class="card-body"><h3>🦷 Daant ka Filling (Masala)</h3><p>Keera laga hua daant, dard aur surakh ka fori ilaaj.</p><div class="price"><b>Rs. 2,500</b><span>PAIN-FREE</span></div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&q=80"><div class="card-body"><h3>💉 Root Canal (RCT)</h3><p>Nas ka ilaaj, shadeed dard ka mukammal khatma. 1 visit me relief.</p><div class="price"><b>Rs. 12,000</b><span>BEST SELLER</span></div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1600172454286-6f0d0c3c1a0a?w=800&q=80"><div class="card-body"><h3>😬 Braces / Tarain Lagwana</h3><p>Terhay daant seedhay karain. Bachon aur baron ke liye.</p><div class="price"><b>Rs. 80,000</b><span>INSTALLMENT</span></div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&q=80"><div class="card-body"><h3>👴 Nakli Daant / Denture</h3><p>Poora set ya 1 daant. Mazboot aur natural lagne wala.</p><div class="price"><b>Rs. 15,000</b><span>GUARANTEE</span></div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&q=80"><div class="card-body"><h3>🦷 Daant Nikalwana</h3><p>Aqal darh (Wisdom Tooth) ka baghair dard ke nikalna.</p><div class="price"><b>Rs. 3,000</b><span>10 MIN</span></div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=800&q=80"><div class="card-body"><h3>👶 Bachon ka Checkup</h3><p>Bachon ke daant ka checkup aur fluoride. Bilkul FREE pehla checkup.</p><div class="price"><b>Rs. 500</b><span>FREE CHECKUP</span></div></div></div>
+</div>
+
+<div class="book" id="booking">
+<div class="book-box">
+<h2>📅 Appointment Book Karain</h2>
+<p>Form bharain, WhatsApp pe foran booking aa jayegi</p>
+<label>Apna Naam *</label>
+<input type="text" id="name" placeholder="Jese: Muhammad Ahmad">
+<label>Mobile Number *</label>
+<input type="tel" id="mobile" placeholder="03xx-xxxxxxx">
+<label>Apki Problem Kya Hai? *</label>
+<select id="problem">
+<option>Teeth Cleaning - Rs. 1,500</option>
+<option>Teeth Whitening - Rs. 8,000</option>
+<option>Daant ka Filling - Rs. 2,500</option>
+<option>Root Canal - Rs. 12,000</option>
+<option>Braces Lagwane Hain - Rs. 80,000</option>
+<option>Nakli Daant - Rs. 15,000</option>
+<option>Daant Nikalwana - Rs. 3,000</option>
+<option>Bachon ka Checkup - Rs. 500</option>
+<option>Dard / Checkup - General</option>
+</select>
+<label>Date Select Karain *</label>
+<input type="date" id="date">
+<label>Time Select Karain *</label>
+<select id="time">
+<option>10:00 AM - 12:00 PM</option>
+<option>12:00 PM - 02:00 PM</option>
+<option>04:00 PM - 06:00 PM</option>
+<option>06:00 PM - 09:00 PM</option>
+<option>09:00 PM - 11:00 PM</option>
+</select>
+<button class="book-btn" onclick="book()">✅ WhatsApp Pe Booking Bhejain</button>
+<a class="call-btn" href="tel:03019485263">📞 Call Karain: 0301-9485263</a>
+<p style="margin-top:10px">📍 Location: Main Bazaar, Faisalabad | Timing: Subah 10 - Raat 11</p>
+</div>
+</div>
+
+<footer>
+<b>Dr. Ahmad Dental Clinic - Faisalabad</b><br>
+Mobile: 0301-9485263 | Rozana Khula Hai | Emergency Available<br>
+© 2026 Dr. Ahmad - Sab Rights Mehfooz Hain
+</footer>
+
+<a class="whatsapp" href="https://wa.me/923019485263?text=Assalam-o-Alaikum%20Dr.%20Ahmad,%20Mujhe%20Appointment%20Chahiye" target="_blank">💬</a>
+
+<script>
+function book(){
+let n=document.getElementById('name').value;
+let m=document.getElementById('mobile').value;
+let p=document.getElementById('problem').value;
+let d=document.getElementById('date').value;
+let t=document.getElementById('time').value;
+if(!n||!m||!d){alert('Bhai, Naam, Mobile aur Date to lazmi likhain!');return;}
+let msg="🦷 *NEW DENTAL BOOKING*%0A%0A👤 Naam: "+n+"%0A📱 Mobile: "+m+"%0A🦷 Problem: "+p+"%0A📅 Date: "+d+"%0A⏰ Time: "+t;
+window.open("https://wa.me/923019485263?text="+msg,"_blank");
+}
+</script>
+</body>
+</html>
