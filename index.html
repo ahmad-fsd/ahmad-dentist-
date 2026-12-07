@@ -2,26 +2,35 @@
 <html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ahmad Dentist - Faisalabad</title>
 <style>
-*{margin:0;font-family:Arial}body{background:#e0f2fe}
+*{margin:0;font-family:Arial}body{background:#e0f2fe;overflow-x:hidden}
+.patti{background:#facc15;color:#000;font-weight:bold;padding:8px;white-space:nowrap;overflow:hidden;font-size:14px}
+.patti span{display:inline-block;animation:chal 12s linear infinite}
+@keyframes chal{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
 .top{background:#0284c7;color:#fff;text-align:center;padding:20px}
 .top h1{font-size:28px;animation:zoom 2s infinite}
 @keyframes zoom{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.top .num{background:#fff;color:#0284c7;display:inline-block;padding:6px 15px;border-radius:20px;font-weight:bold;margin-top:8px;animation:zoom 1.5s infinite}
 .hero{text-align:center;padding:15px}
 .hero img{width:100%;max-width:500px;border-radius:15px;animation:pic 3s ease-in-out infinite}
 @keyframes pic{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-10px) scale(1.03) rotate(1deg)}}
 .box{background:#fff;margin:12px;border-radius:15px;overflow:hidden;display:flex;box-shadow:0 5px 15px #0002;animation:up 1s}
 @keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 .box img{width:115px;height:115px;object-fit:cover;animation:pic2 2.5s ease-in-out infinite}
-@keyframes pic2{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
-.box div{padding:10px}.box h3{font-size:15px;color:#0c4a6e}.box p{font-size:12px;color:#666}.box b{color:#0284c7;font-size:16px}
+@keyframes pic2{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.08) rotate(2deg)}}
+.box div{padding:10px;animation:slide 1s}
+@keyframes slide{from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:translateX(0)}}
+.box h3{font-size:15px;color:#0c4a6e}.box p{font-size:12px;color:#666}.box b{color:#0284c7;font-size:16px}
 .form{background:#fff;margin:15px;padding:18px;border-radius:15px}
-.form h2{text-align:center;color:#0c4a6e}.form input,.form select{width:100%;padding:12px;margin-top:8px;border:1.5px solid #ddd;border-radius:10px}
+.form h2{text-align:center;color:#0c4a6e}.form label{font-size:13px;font-weight:bold;display:block;margin-top:10px}
+.form input,.form select{width:100%;padding:12px;margin-top:5px;border:1.5px solid #ddd;border-radius:10px}
 .form button{width:100%;padding:13px;background:#25D366;color:#fff;border:0;border-radius:10px;font-weight:bold;margin-top:12px;font-size:16px}
 .call{display:block;text-align:center;background:#0284c7;color:#fff;padding:12px;border-radius:10px;text-decoration:none;margin-top:10px;font-weight:bold}
 .foot{text-align:center;padding:15px;font-size:12px;color:#666}
 </style></head><body>
 
-<div class="top"><h1>🦷 Dr. Ahmad Dentist</h1><p>Faisalabad | Pain-Free Ilaaj | 0301-9485263</p></div>
+<div class="patti"><span>🦷 Dr. Ahmad Dental Clinic Faisalabad &nbsp; 📞 Call / WhatsApp: 0301-9485263 &nbsp; ✨ Pain-Free Ilaaj &nbsp; 📍 Main Bazaar Faisalabad &nbsp; 🦷 Dr. Ahmad Dental Clinic Faisalabad &nbsp; 📞 Call: 0301-9485263 &nbsp;</span></div>
+
+<div class="top"><h1>🦷 Dr. Ahmad Dentist</h1><p>Faisalabad | Pain-Free Ilaaj</p><div class="num">📞 0301-9485263</div></div>
 
 <div class="hero"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&q=80"><h2 style="margin-top:10px;color:#0c4a6e">Muskurahat Wapis Lao 😁</h2><p style="font-size:13px;color:#555">Sasta, Saaf aur Dard ke Baghair Ilaaj</p></div>
 
@@ -36,13 +45,18 @@
 
 <div class="form">
 <h2>📅 Booking Karain</h2>
-<input id="n" placeholder="">
-<input id="m" placeholder="">
+<label>Apna Naam *</label>
+<input id="n" placeholder="Write Name">
+<label>Mobile Number *</label>
+<input id="m" placeholder="03xx-xxxxxxx">
+<label>Apki Problem Kya Hai? *</label>
 <select id="p"><option>Teeth Cleaning - 1500</option><option>Whitening - 8000</option><option>Root Canal - 12000</option><option>Filling - 2500</option><option>Nakli Daant - 15000</option><option>Braces - 80000</option><option>General Checkup</option></select>
+<label>Date Select Karain *</label>
 <input type="date" id="d">
+<label>Time Select Karain *</label>
 <select id="t"><option>10 AM - 12 PM</option><option>12 PM - 2 PM</option><option>4 PM - 6 PM</option><option>6 PM - 9 PM</option></select>
 <button onclick="b()">✅ WhatsApp Pe Bhejain</button>
-<a class="call" href="tel:03019485263">📞 Call: 0301-9485263</a>
+<a class="call" href="tel:03019485263">📞 Call Karain: 0301-9485263</a>
 </div>
 
 <div class="foot"><b>Dr. Ahmad Dental Clinic - Faisalabad</b><br>Timing: 10 AM - 11 PM | Rozana Khula</div>
